@@ -167,7 +167,7 @@ up until the :ref:`Tag <tagging>` final step.
 
   * Internal version identifiers updates
   * Release Tagged :ref:`Tag <tagging>` the release.
-  * The ``release`` branch is then no longer required and 
+  * The ``release`` branch is then no longer required and
     may be subsequently deleted.
 
 * If a release candidate completely fails adoption testing then:
