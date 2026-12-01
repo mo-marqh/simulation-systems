@@ -195,6 +195,7 @@ Release Branch Protection Rules
 * No macros may be added to the release branch.
 
 .. _hotfix:
+
 Hotfix Release
 --------------
 
